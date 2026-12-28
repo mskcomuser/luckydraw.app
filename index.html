@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サプライズ抽選！</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="background-grid"></div>
+
+  <main class="lottery">
+    <header class="header">
+      <p class="header-label">SPECIAL EVENT SYSTEM</p>
+      <h1>サプライズ抽選！</h1>
+      <p class="header-subtitle">SPECIAL LUCKY NUMBER GENERATOR</p>
+    </header>
+
+    <section class="main-panel">
+      <div class="panel-label">
+        <span class="status-dot"></span>
+        RANDOM NUMBER SYSTEM
+      </div>
+
+      <p class="number-label">WINNING NUMBER</p>
+      <div id="number">---</div>
+
+      <button id="drawButton" class="draw-button">
+        <span>抽選スタート</span>
+        <span class="button-arrow">▶</span>
+      </button>
+
+      <p id="message">抽選を開始してください</p>
+    </section>
+
+    <section class="history-panel">
+      <div class="history-heading">
+        <div>
+          <p class="history-label">RESULT LOG</p>
+          <h2>当選履歴</h2>
+        </div>
+        <span class="history-icon">▤</span>
+      </div>
+
+      <div id="history">
+        まだ当選者はいません
+      </div>
+
+      <button id="resetButton" class="reset">
+        抽選をリセット
+      </button>
+    </section>
+
+    <footer>
+      <span>SYSTEM ONLINE</span>
+      <span>CYBER DRAW SYSTEM © 2026</span>
+    </footer>
+  </main>
+
+  <audio id="drumSound" src="doramulol.mp3" preload="auto"></audio>
+</body>
+</html>
